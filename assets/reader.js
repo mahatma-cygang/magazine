@@ -1,4 +1,4 @@
-// 월요 부동산 리더: 장 넘김(키보드·스와이프·버튼), 진행률, 목차, #주소 바로가기, 한 페이지 보기, 테마
+// 부동산 인사이트 리더: 장 넘김(키보드·스와이프·버튼), 진행률, 목차, #주소 바로가기, 한 페이지 보기, 테마
 (() => {
   const $ = s => document.querySelector(s);
   const slides = [...document.querySelectorAll('.slide')];
