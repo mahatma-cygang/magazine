@@ -37,6 +37,11 @@ body{overflow:auto}
 .list li a{display:grid;grid-template-columns:6.5em minmax(0,1fr) auto;gap:12px;padding:14px 0;border-bottom:1px solid var(--rule);color:var(--ink);text-decoration:none;align-items:baseline}
 .list li a span{color:var(--mute);font-size:14px;font-variant-numeric:tabular-nums}
 .list li a em{font-style:normal;color:var(--a1);font-size:14px;font-weight:700}
+.side{display:block;margin-top:40px;padding:22px 26px;background:var(--panel);border:1px solid var(--rule);border-left:4px solid var(--a1);border-radius:14px;color:var(--ink);text-decoration:none}
+.side h3{font-size:21px;margin:6px 0 8px}
+.side p{color:var(--mute);font-size:15px;max-width:640px}
+.side .go{display:inline-block;margin-top:10px;font-weight:700;color:var(--a2)}
+.side:hover{border-color:var(--a1)}
 .about{margin-top:40px;font-size:14.5px;color:var(--mute);border-top:1px solid var(--rule);padding-top:18px}
 @media(max-width:760px){.latest{grid-template-columns:minmax(0,1fr)}.list li a{grid-template-columns:minmax(0,1fr)}.list li a span{order:-1}}
 </style>
@@ -69,6 +74,14 @@ body{overflow:auto}
       <li><a href="issues/2026-12-21/"><span>2026.12.21</span>실거주자 세금은 줄고, 살지 않고 가진 집의 비용은 늘어난다<em>창간호</em></a></li>
     </ol>
   </section>
+
+  <!-- 함께 보는 리포트: 시군구 동향 목록 페이지로 연결하므로 매주 바꿀 필요 없음 -->
+  <a class="side" href="sigungu/">
+    <div class="kick">함께 보기 · 매주 금요일 아침</div>
+    <h3>시군구 아파트 동향</h3>
+    <p>한국부동산원 주간 지수로 수도권과 5대 광역시 시군구 117곳의 매매·전세 흐름을 보고, 변동이 큰 지역은 단지 실거래로 한 번 더 들여다봅니다.</p>
+    <span class="go">최신 호 보기 →</span>
+  </a>
 
   <p class="about">부동산 인사이트는 공개 자료를 정리·해석한 정보 매체이며 투자 권유가 아닙니다. 수치는 각 호의 발행일 기준이며, 이후 정정되거나 바뀔 수 있습니다.</p>
 </div>
