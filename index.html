@@ -37,6 +37,7 @@ body{overflow:auto}
 .list li a{display:grid;grid-template-columns:6.5em minmax(0,1fr) auto;gap:12px;padding:14px 0;border-bottom:1px solid var(--rule);color:var(--ink);text-decoration:none;align-items:baseline}
 .list li a span{color:var(--mute);font-size:14px;font-variant-numeric:tabular-nums}
 .list li a em{font-style:normal;color:var(--a1);font-size:14px;font-weight:700}
+.latest.special{margin-top:18px;border-left:4px solid var(--a2)}
 .side{display:block;margin-top:40px;padding:22px 26px;background:var(--panel);border:1px solid var(--rule);border-left:4px solid var(--a1);border-radius:14px;color:var(--ink);text-decoration:none}
 .side h3{font-size:21px;margin:6px 0 8px}
 .side p{color:var(--mute);font-size:15px;max-width:640px}
@@ -67,10 +68,22 @@ body{overflow:auto}
     <img src="issues/2026-12-28/og.png" alt="부동산 인사이트 2호 표지" loading="lazy">
   </a>
 
+  <!-- 특별호: 연간 결산. 주간 최신호와 따로 둔다 -->
+  <a class="latest special" href="issues/2026-special/">
+    <div class="txt">
+      <div class="kick">특별호 · 연간 결산 · 2026년 12월 31일(목)</div>
+      <h2>2026년 부동산시장 핵심정리</h2>
+      <p>지역, 가격대, 전월세, 청약과 분양, 재건축, 공급에서 벌어진 일과 대출, 금리, 세금, 정부정책이라는 원인을 열 주제로 정리했습니다. 실수요자·투자자 관점과 2027년 전망까지 42장.</p>
+      <span class="go">읽기 →</span>
+    </div>
+    <img src="issues/2026-special/og.png" alt="부동산 인사이트 특별호 표지" loading="lazy">
+  </a>
+
   <section class="list">
     <h3>전체 호 목록</h3>
     <ol>
       <!-- 새 호는 이 줄 바로 아래에 li 한 줄을 복사해 넣으세요(최신이 위) -->
+      <li><a href="issues/2026-special/"><span>2026.12.31</span>2026년 부동산시장 핵심정리<em>특별호</em></a></li>
       <li><a href="issues/2026-12-28/"><span>2026.12.28</span>올해 남은 나흘, 전세대출과 세금이 바뀐다<em>2호</em></a></li>
       <li><a href="issues/2026-12-21/"><span>2026.12.21</span>실거주자 세금은 줄고, 살지 않고 가진 집의 비용은 늘어난다<em>창간호</em></a></li>
     </ol>
